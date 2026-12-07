@@ -8,7 +8,7 @@
     "dev:frontend": "cd packages/page && bun run dev"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9"
+    "@biomejs/biome": "2.6.10"
   },
   "packageManager": "pnpm@12.6.0"
 }
